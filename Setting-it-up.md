@@ -12,4 +12,6 @@ This specifies the IP address of the server. In Windows, run `ipconfig` and find
 ### `server_port`
 The port that the server should use. Normally, you can leave this the default value unless you have a different application using that port. In GNU/Linux, you can check this with:
 
-    `netstat -an | grep PORT_NUMBER_YOU_WANT_TO_USE`.
+    netstat -an | grep PORT_NUMBER_YOU_WANT_TO_USE
+
+.
