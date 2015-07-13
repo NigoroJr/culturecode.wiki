@@ -17,6 +17,6 @@ The rows of the tables represent the team looking, and the columns are the teams
 +-+-+-+
 ```
 
-this table represents the game with three teams. Team 0 (the first row) can see all three teams as the correct teams. Team 1 (second row) can see all three teams, but they will all look like team 1. Team 2 can only see two teams (actual team IDs are teams 1 and 2) and they see team 1 as team 0 (so they are presented with incorrect information). `I` for "invisible" should be written as `-1` in the TOML file.
+this table represents the game a three teams. Team 0 (the first row) can see all three teams as the correct teams. Team 1 (second row) can see all three teams, but they will all look like team 1. Team 2 can only see two teams (actual team IDs are teams 1 and 2) and they see team 1 as team 0 (so they are presented with incorrect information). `I` for "invisible" should be written as `-1` in the TOML file.
 
 You can generate the three tables using the `table_generator.rb` script in the `server` directory. You will need Ruby (tested with 2.2.2) to use this script.
