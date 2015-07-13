@@ -15,3 +15,12 @@ The port that the server should use. Normally, you can leave this the default va
     netstat -an | grep PORT_NUMBER_YOU_WANT_TO_USE
 
 .
+
+## `client.js`
+This file can be found in the `client` directory of the repository. Change the part where it says:
+
+    var socket = io.connect('http://localhost:3000');
+
+to match the IP address and the port number stated in the `culturecode.conf`.
+
+This is all you need to do for this file. Copy the content of the `client` directory to a publicly-accessibly location (using a HTTP server).
